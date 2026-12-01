@@ -1,3 +1,5 @@
+> **Moved:** merged into [lexifina/united-states-florida-law](https://github.com/lexifina/united-states-florida-law) as one dated history (same paths). This repository is archived.
+
 Part of [lexifina/global-law](https://github.com/lexifina/global-law).
 
 # united-states-florida-session-laws-law
